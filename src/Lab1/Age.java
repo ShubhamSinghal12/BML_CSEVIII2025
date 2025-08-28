@@ -8,7 +8,12 @@ public class Age {
 		int age = 50;
 		if(age < 18)
 		{
+			int i = 0;
 			System.out.println("Child");
+			if(age == 10)
+			{
+				System.out.println(i);
+			}
 		}
 		else if (age < 60)
 		{
@@ -17,6 +22,8 @@ public class Age {
 		else {
 			System.out.println("Senior Citizen");
 		}
+		
+//		System.out.println(i);
 
 	}
 
